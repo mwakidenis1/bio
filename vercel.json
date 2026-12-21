@@ -2,7 +2,7 @@
   "framework": "nextjs",
   "functions": {
     "src/actions/*.ts": {
-      "runtime": "nodejs20"
+      "runtime": "nodejs20.x"
     }
   },
   "headers": [
