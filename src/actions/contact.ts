@@ -5,7 +5,7 @@
 // Contact form server action with email sending and database storage
 
 import { z } from 'zod'
-import { db } from '@/lib/db'
+import { db } from '../lib/db'
 
 // Validation schema
 const contactSchema = z.object({

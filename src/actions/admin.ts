@@ -5,8 +5,8 @@
 // Admin authentication and dashboard server actions
 
 import { z } from 'zod'
-import { createToken, verifyToken } from '@/lib/jwt'
-import { db } from '@/lib/db'
+import { createToken, verifyToken } from '../lib/jwt'
+import { db } from '../lib/db'
 
 // Demo admin user (in production, use database)
 const ADMIN_USER = {
