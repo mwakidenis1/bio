@@ -57,7 +57,7 @@ export default function Home() {
   return (
     <>
       <header className="site-header">
-        <a className="brand" href="#home" aria-label="My Portfolio home">
+        <a className="brand" href="#home" aria-label="Mwaki Denis home">
           <span className="brand-mark">M</span>
           <span>MWAKI DENIS<span className="brand-dot">.</span></span>
         </a>
@@ -201,7 +201,7 @@ export default function Home() {
       <footer className="site-footer">
         <a className="brand" href="#home"><span className="brand-mark">M</span><span>MWAKI DENIS<span className="brand-dot">.</span></span></a>
         <p>Thoughtful technology. Reliable delivery.</p>
-        <span>© {new Date().getFullYear()} My Portfolio</span>
+        <span>© {new Date().getFullYear()} Mwaki Denis</span>
       </footer>
 
       <style jsx global>{`
