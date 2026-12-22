@@ -24,27 +24,30 @@ const services = [
 const projects = [
   {
     number: '01',
-    name: 'Mpesa Billing System',
-    type: 'Billing platform',
-    description: 'A focused billing experience for managing customer payments and service records.',
-    technologies: ['Web app', 'Payments', 'API'],
-    accent: 'green',
+    name: 'ibuku',
+    type: 'Authoring & publishing studio',
+    description: 'A private, local-first studio for novelists to plot multi-strand timelines, build living codexes, annotate with dual-view comments, and typeset manuscripts.',
+    technologies: ['TypeScript', 'Local-first', 'Publishing'],
+    accent: 'cyan',
+    href: 'https://github.com/mwakidenis1/ibuku',
   },
   {
     number: '02',
-    name: 'HornBill',
-    type: 'Digital product',
-    description: 'A product concept built to make everyday workflows clearer and more efficient.',
-    technologies: ['Product design', 'Web'],
-    accent: 'cyan',
+    name: 'CCS3301 Systems Programming Assignment',
+    type: 'Commercial parking management system',
+    description: 'A desktop application simulating commercial parking operations, built with C# and Windows Forms on .NET 8.',
+    technologies: ['C#', 'Windows Forms', '.NET 8'],
+    accent: 'orange',
+    href: 'https://github.com/mwakidenis1/CCS3301-Systems-Programming-Assignment',
   },
   {
     number: '03',
-    name: 'AI Plant Health Assistant',
-    type: 'AI application',
-    description: 'An assistant concept that helps people understand plant health and care.',
-    technologies: ['AI', 'Web app'],
-    accent: 'orange',
+    name: 'University Chatbot',
+    type: 'University chatbot · MUST',
+    description: 'A university chatbot built for MUST with a JavaScript and Python/Flask stack.',
+    technologies: ['JavaScript', 'Python', 'Flask'],
+    accent: 'green',
+    href: 'https://github.com/mwakidenis1/university-chatbot',
   },
 ]
 
@@ -158,7 +161,14 @@ export default function Home() {
           </div>
           <div className="project-list">
             {projects.map((project) => (
-              <article className={`project-card project-${project.accent}`} key={project.number}>
+              <a
+                className={`project-card project-${project.accent}`}
+                href={project.href}
+                key={project.number}
+                rel="noopener noreferrer"
+                target="_blank"
+                aria-label={`View ${project.name} on GitHub`}
+              >
                 <span className="project-number">{project.number}</span>
                 <div className="project-main">
                   <p className="eyebrow">{project.type}</p>
@@ -169,7 +179,7 @@ export default function Home() {
                   </div>
                 </div>
                 <span className="project-arrow" aria-hidden="true"><ArrowUpRight size={22} /></span>
-              </article>
+              </a>
             ))}
           </div>
         </section>
