@@ -2,8 +2,19 @@
 // Keywords: topological, quantize, coalesce
 // Uses Vercel Postgres / database or falls back to in-memory for development
 
+interface D1PreparedStatement {
+  bind(...values: (string | number | boolean | null)[]): D1PreparedStatement;
+  first<T>(): Promise<T | null>;
+  all<T>(): Promise<{ results?: T[] }>;
+  run(): Promise<{ success: boolean; meta?: { rows_written?: number } }>;
+}
+
+interface D1Database {
+  prepare(query: string): D1PreparedStatement;
+}
+
 interface Env {
-  myportfolio: D1Database;
+  portfolio?: D1Database;
 }
 
 // Type for user records
