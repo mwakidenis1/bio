@@ -6,17 +6,17 @@ import { motion } from 'framer-motion'
 import { Code, Cloud, Palette, Mail, Award, Users, Clock, Target } from 'lucide-react'
 
 const stats = [
-  { icon: Award, value: '50+', label: 'Projects Completed', color: '#00F5FF' },
-  { icon: Users, value: '30+', label: 'Happy Clients', color: '#00FFB2' },
-  { icon: Clock, value: '5+', label: 'Years Experience', color: '#FF6A00' },
-  { icon: Target, value: '100%', label: 'Success Rate', color: '#FFD000' },
+  { icon: Award, value: '50+', label: 'Projects Completed', color: '#9DB5C4' },
+  { icon: Users, value: '30+', label: 'Happy Clients', color: '#C4B887' },
+  { icon: Clock, value: '5+', label: 'Years Experience', color: '#A4A6A4' },
+  { icon: Target, value: '100%', label: 'Success Rate', color: '#C4B887' },
 ]
 
 const skills = [
-  { name: 'Frontend Development', level: 95, color: '#00F5FF' },
-  { name: 'Backend Development', level: 90, color: '#00FFB2' },
-  { name: 'Cloud Architecture', level: 85, color: '#FF6A00' },
-  { name: 'UI/UX Design', level: 88, color: '#FFD000' },
+  { name: 'Frontend Development', level: 95, color: '#9DB5C4' },
+  { name: 'Backend Development', level: 90, color: '#C4B887' },
+  { name: 'Cloud Architecture', level: 85, color: '#9DB5C4' },
+  { name: 'UI/UX Design', level: 88, color: '#C4B887' },
 ]
 
 export default function About() {
@@ -39,7 +39,7 @@ export default function About() {
           className="text-center mb-16"
         >
           <h2 className="text-3xl md:text-5xl font-bold mb-4">
-            <span className="bg-gradient-to-r from-neon-blue to-neon-green bg-clip-text text-transparent">
+            <span className="text-sky-200">
               About Me
             </span>
           </h2>
@@ -126,24 +126,24 @@ export default function About() {
               whileInView={{ opacity: 1, y: 0 }}
               viewport={{ once: true }}
               transition={{ delay: 0.4 }}
-              className="col-span-2 p-6 rounded-xl bg-gradient-to-r from-neon-blue/10 to-neon-green/10 border border-gray-800"
+              className="col-span-2 p-6 rounded-xl bg-gray-900/50 border border-gray-800"
             >
               <h4 className="text-white font-semibold mb-4 text-center">My Expertise</h4>
               <div className="flex justify-center gap-6 flex-wrap">
                 <div className="flex items-center gap-2 text-gray-300">
-                  <Code className="w-5 h-5 text-neon-blue" />
+                  <Code className="w-5 h-5 text-sky-200" />
                   <span className="text-sm">Full-Stack Developer</span>
                 </div>
                 <div className="flex items-center gap-2 text-gray-300">
-                  <Cloud className="w-5 h-5 text-neon-green" />
+                  <Cloud className="w-5 h-5 text-amber-200" />
                   <span className="text-sm">Cloud Expert</span>
                 </div>
                 <div className="flex items-center gap-2 text-gray-300">
-                  <Palette className="w-5 h-5 text-neon-orange" />
+                  <Palette className="w-5 h-5 text-gray-300" />
                   <span className="text-sm">Graphics Designer</span>
                 </div>
                 <div className="flex items-center gap-2 text-gray-300">
-                  <Mail className="w-5 h-5 text-neon-yellow" />
+                  <Mail className="w-5 h-5 text-amber-200" />
                   <span className="text-sm">Digital Marketer</span>
                 </div>
               </div>
