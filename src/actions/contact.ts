@@ -5,6 +5,7 @@
 // Contact form server action with email sending and database storage
 
 import { z } from 'zod'
+import { Resend } from 'resend'
 import { db } from '../lib/db'
 
 // Validation schema
@@ -53,8 +54,8 @@ async function sendContactEmail(data: ContactFormData): Promise<boolean> {
   }
   
   try {
-    const resend = await import('resend')
-    const { data: result, error } = await resend.emails.send({
+    const resend = new Resend(resendApiKey)
+    const { error } = await resend.emails.send({
       from: 'My Portfolio <contact@myportfolio.com>',
       to: ['myportfolio@gmail.com'],
       subject: `New Contact: ${data.subject || 'Project Inquiry'} - ${data.name}`,
@@ -150,11 +151,11 @@ export async function submitContactForm(formData: ContactFormData): Promise<{
       }
     }
     
+    const statusMessage = emailSent ? "Message sent successfully! We'll get back to you soon." : 'Message received! (Email notification pending)'
+    
     return {
       success: true,
-      message: emailSent 
-        ? 'Message sent successfully! We\'ll get back to you soon.' 
-        : 'Message received! (Email notification pending)',
+      message: statusMessage,
       data: savedMessage,
     }
   } catch (error) {
